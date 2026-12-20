@@ -1,3 +1,9 @@
 # Player Guide
 
-For new games and reading the interface, start at [Home](Home). For an interrupted supply chain or a building that has stopped operating, use [Troubleshooting](Troubleshooting). For all unlocks, recipes and object-specific mechanics, see the [Object Reference](Object-Reference).
+The complete, updated guide is now organized into topic-based pages.
+
+- [Getting Started](Getting-Started) — controls, first settlement, world options and saves.
+- [Strategy Guide](Strategy-Guide) — practical play styles, supply chains and planning.
+- [Illustrated building encyclopedia](Illustrated-Building-Index) — all 96 build-menu tools.
+- [Troubleshooting and FAQ](Troubleshooting-and-FAQ) — current fixes and common questions.
+- [Wiki home](Home) — browse the complete player manual.

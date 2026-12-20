@@ -1,5 +1,7 @@
 # Object Reference
 
+> **Historical reference — Preview 29.** For current Preview 34 Hotfix 3, see the [illustrated building encyclopedia](Illustrated-Building-Index), [building catalogue](Building-Catalogue) and [current player wiki](Home). The detailed object IDs, operating recipes and storage values below are retained from the earlier version. Verify any numbers against your installed version.
+
 [Home](Home) · [Troubleshooting](Troubleshooting)
 
 Covers **all 93 registered construction types** in the City Evolution Preview 29 update with permanent gold and oil deposits. Reference commit [`c94e075`](https://github.com/Levan7/city-evolution/blob/c94e075bc118f281dff55b76d87dab5fcee6a1b5/CHANGELOG.md). Object IDs are stable lookup keys for the data and simulation.

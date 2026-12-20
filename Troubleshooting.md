@@ -1,5 +1,7 @@
 # Troubleshooting
 
+> **Historical guide — Preview 29.** For current Preview 34 Hotfix 3, use [Troubleshooting and FAQ](Troubleshooting-and-FAQ), the [Strategy Guide](Strategy-Guide), and the [current Wiki home](Home). Older examples below are preserved for context.
+
 [Home](Home) · [Object Reference](Object-Reference)
 
 For Preview 29 with the permanent-deposit industry update. Start with a specific building and the commodity it needs. Trace the chain from production, through storage and transport, to that building's inventory.

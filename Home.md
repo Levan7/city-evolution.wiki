@@ -1,26 +1,42 @@
 # City Evolution Wiki
 
-This wiki documents the Preview 29 regional industry update with permanent gold and oil deposits. The reference uses the game source at [`c94e075`](https://github.com/Levan7/city-evolution/tree/c94e075bc118f281dff55b76d87dab5fcee6a1b5).
+**Player guide · Preview 34 Hotfix 3**
 
-| Start here | What you will find |
-| --- | --- |
-| [Object Reference](Object-Reference) | All 93 registered construction types. Includes their build drawer, technology unlock, cost, footprint, storage, operating inputs and outputs, and special placement rules. Terrain and tools are covered separately. |
-| [Troubleshooting](Troubleshooting) | Step-by-step diagnosis for shortages, stalled factories, unpowered districts, crowded stops, trade failures, fires and Mayor plans. |
+Build a city from a quiet settlement into a connected regional economy. Manage food and water, power, jobs, industry, trade, public services, transportation, technology, neighborhoods and taxes—or give the Mayor responsibility for some of those decisions.
 
-## Starting a city
+[Download the game](https://github.com/Levan7/city-evolution/releases) | [Source code](https://github.com/Levan7/city-evolution) | [Issues](https://github.com/Levan7/city-evolution/issues)
 
-1. A fresh configuration defaults to a 100 × 100 map with a starter village. You can change the size or disable the village in New World.
-2. Check your homes, market, farm and Water Tower with **Query**. Connect their street access and let the city run long enough for inventories to move.
-3. Add jobs where residents can reach them. Grow Food and Water deliveries as housing fills. To start producing Goods, connect a pottery to Ore, Coal and Labor, or connect a staffed Wood Farm to a Sawmill once the technology unlocks.
-4. Choose an electricity source for your budget and technology. A Local windmill supplies low voltage. Grid sources supply high voltage, which a Substation can convert for nearby low-voltage users.
-5. Use the **Transport** report for trips and congestion, **City Advisors** for location links, and the object panel for input stocks. These show different parts of the same problem.
+## Start here
 
-## Reading the reports
+- [Getting started](Getting-Started#1-quick-start-for-a-new-player): make your first city sustainable.
+- [Practical strategies](Strategy-Guide): learn how systems fit together through examples.
+- [Illustrated encyclopedia](Illustrated-Building-Index): identify any build-menu object and see its purpose, resources, cost and unlock level.
+- [Troubleshooting](Troubleshooting-and-FAQ): diagnose stalls, shortages or missing connections.
 
-- **Inventory** shows what the selected building has. **Production** shows what moved through the operating counters during the reporting period.
-- **Storage limit** is inventory capacity. **Operating requirement** is what must be available for a batch. A building can show positive stock while still lacking a full batch.
-- **Transport access** means the building touches the relevant route. To deliver a resource, the supplier and buyer also need a usable connection and matching trade directions.
-- **Labor** is a simulated commodity. A building's Labor inventory, the city's population and the city's number of skilled workers are separate measures.
-- A game month has 100 simulation days. Per-batch recipes and per-month totals use different time bases.
+## Explore the game
 
-For a support question, identify the build version, object name and coordinates. Include an Inventory screenshot, the nearest supplier and receiver, and any warning. The [Troubleshooting guide](Troubleshooting) explains which checks distinguish those symptoms.
+- [Getting started and controls](Getting-Started)
+- [Economy, taxes and public funding](Economy-and-Budget)
+- [City Hall, districts, plans and politics](City-Hall-and-Politics)
+- [Mayor and autonomy](Mayor-and-Autonomy)
+- [Transport and freight](Transport-and-Freight)
+- [Industry, mines, ports and tourism](Industry-and-Trade)
+- [Power and clean grid](Power-and-Utilities)
+- [Technology, land value and map views](Technology-and-Development)
+- [Nature, weather and regional events](Nature-and-Weather)
+- [Building catalogue](Building-Catalogue)
+- [Illustrated building and tool encyclopedia](Illustrated-Building-Index)
+- [Practical strategies and layouts](Strategy-Guide)
+- [Troubleshooting, FAQ and glossary](Troubleshooting-and-FAQ)
+- [Versions, sources and bug reporting](Versions-and-Sources)
+
+## Detailed reference and archive
+
+- [Object Reference](Object-Reference) — older Preview 29 reference with construction IDs, stock limits and per-batch recipes. For current rules, start with the illustrated encyclopedia and confirm values in-game.
+- [Original troubleshooting guide](Troubleshooting) — preserved for older saves and historical detail; use [current troubleshooting](Troubleshooting-and-FAQ) for the latest mechanics.
+
+## Version and accuracy
+
+This edition targets [v0.34.3-preview](https://github.com/Levan7/city-evolution/releases/tag/v0.34.3-preview). **[34.3]** identifies newly source-verified information. **[34.2]**, **[code]**, **[notes]** and **[check in game]** identify inherited evidence from the previous wiki, not a fresh verification of all numbers. Check in-game Help for the exact settings and see [Versions and sources](Versions-and-Sources) for verification details.
+
+This wiki covers the C++ game. The separate Godot port may behave differently.
