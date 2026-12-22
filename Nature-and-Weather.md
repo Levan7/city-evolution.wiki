@@ -27,6 +27,10 @@
 ---
 
 
+### Large coastal maps (Preview 35)
+
+New natural terrain maps of 150×150 tiles or more have a navigable, winding coastline along the southern edge and wider rivers. At 300×300 and above, rivers widen further. The coast uses the existing water and navigation rules, so it can support waterfront trade where the port placement rules allow. The flat barren sandbox and existing saved terrain are unchanged; there is no separate saltwater ecosystem yet.
+
 ## 21. Seasons, weather and regional events
 
 <img src="https://raw.githubusercontent.com/Levan7/city-evolution/v0.34.3-preview/tests/ui-baselines/1920x1080/climate-goals.png" alt="City Outlook reference view" width="560">
@@ -47,6 +51,8 @@
 - **Hotfix 3 visuals:** animated frames and snow layers are prepared together; trees have stronger patchy snow coverage and snowfall density scales with screen size (about 209 flakes at 720p and 471 at 1080p). Roads, objects and buildings remain readable. Existing seasons and simulation rules are unchanged. [34.3]
 - **Sunlight for solar** (City Outlook) shows how much sun reaches solar plants right now.
 - The **People visible** toggle shows or hides walking residents.
+
+The new Gothic home, both styles of City Hall and Parliament participate in the existing seasonal snow overlays, rainy weather and night lighting. Snow coverage is intended to preserve visible roofs and building identity.
 
 ### 21.3 Regional events
 

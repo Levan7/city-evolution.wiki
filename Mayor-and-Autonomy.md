@@ -98,6 +98,10 @@ The mayor first looks for opportunities to reconnect road components with stocke
 
 Example: if one empty home and one hungry occupied neighborhood both lack roads, the latter receives more need-based priority, although route costs can change the choice. The mayor builds a legal next segment and reassesses, rather than committing the entire route at once. Check his **report** for the chosen reason or blockage. [34.3]
 
+### Residential districts (Preview 35)
+
+The mayor prefers designated Residential districts when looking for housing sites, and avoids placing major polluters such as heavy industry, coal power and refineries in them. These are placement preferences, not a restriction on the player's manual construction. Well-supplied homes with low pollution gain desirability. To hide map clutter without changing the mayor's permitted area, use City Hall → Districts → Hide district outlines; the same option is available from Map overlays and hides the mayor work-area border as well.
+
 ### 9.9 Choosing a play style
 
 - **Hands-on:** keep Mayor OFF and choose tax/funding settings individually.

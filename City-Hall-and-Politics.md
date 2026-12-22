@@ -60,6 +60,12 @@ The fifth City Hall tab (older versions call it *Sky*, then *Sky & Goals*) is no
 ---
 
 
+### 5.6 Civic landmarks and public demonstrations (Preview 35)
+
+The City Hall management button remains available whether or not you build a physical hall. The new City Hall and Parliament are ceremonial buildings, with no resource requirements or economic bonuses. Build them from Civic, then use Query on the building to see the city's approval rating, current status and the leading citizen advisory concerns. City Hall is Gothic below 25% technology and modern thereafter; Parliament unlocks at 60%. Only one of each may exist.
+
+Peaceful demonstrations are normal even in well-run cities. Each month, the chance of a demonstration at a landmark is 4% at approval 65 or higher, 12% at 40–64, 35% at 20–39, and 60% below 20. At approval below 20, a demonstration has a 15% chance of becoming a civic fire. The emergency service handles it as a real fire incident; if left unattended it can become ruined. Reconstruction starts after suppression and takes 30 game days. City Hall rebuilds in the appropriate architectural era. Improve the problems in the advisory report rather than relying on landmarks to boost approval.
+
 ## 6. Districts
 
 A **district** is a named, coloured zone you draw on the map. It can cover buildings you have already built.
@@ -75,7 +81,7 @@ You can have up to **12 districts**. You can rename, retype or delete them. Dele
 
 ### 6.2 District types and their effects
 
-| Type | Outline colour | Effect [34.3] |
+| Type | Outline colour | Effect (Preview 35) |
 |---|---|---|
 | Industrial | orange | With **2 or more factories** inside, the factories run **20% faster**. |
 | Technology | blue | A **technology campus** with a school or university in the same district runs **20% faster**. |
@@ -84,8 +90,11 @@ You can have up to **12 districts**. You can rename, retype or delete them. Dele
 | Trade | yellow | No speed bonus. The advisor warns if it has no port or warehouse. |
 | Gentrify | See map | Eligible properties develop sooner; idle factory sites can be proposed for conversion (section [16](Technology-and-Development#16-neighborhoods-land-value-and-development)). |
 | Historic | See map | Preserves development levels/character and boosts local heritage appeal (section [16](Technology-and-Development#16-neighborhoods-land-value-and-development)). |
+| Residential | mint | Homes with food and water in stock and local pollution below 100 gain 12 desirability points. The mayor prefers housing sites here and avoids major polluters. |
 
 Districts also appear in the advisor messages and in the mayor's work area. Hover over a district with the query tool to see its name and contents in the status bar. [code]
+
+**District visibility:** open City Hall → Districts and select **Hide district outlines** (or **Show district outlines**). The same toggle is also available under Map overlays. This hides permanent district and mayor work-area borders without disabling their effects. The selection is saved with the city; drawing a new district still displays its rectangle.
 
 **Tip:** the district effects multiply the staffing effects in section [7](Economy-and-Budget#7-skills-workers-and-factories).
 

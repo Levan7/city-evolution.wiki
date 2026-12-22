@@ -43,6 +43,14 @@ Every building has inputs and outputs. The main resources are:
 
 A building runs at a fraction of its capacity. Its **activity** depends on how much of each input it has. For example, a factory that gets only half its ore produces at about half speed. [code]
 
+#### Goods supply in Preview 35
+
+The Stats panel now shows **Goods Ready**: immediate consumer requirements covered by stock, weighted by the goods needed for the next essential purchase or production batch. Empty transport and warehouse storage no longer depress the reading. N/A means there are no active goods consumers. This is a stock-readiness estimate, not a guarantee of tomorrow's production.
+
+Start with pottery, textile mills, blacksmiths, sawmills or port imports as technology allows. Make sure they receive their raw inputs and connect them to markets and freight warehouses. Freight warehouses now recover surplus circulating goods and prioritize low-stock buyers, including occupied homes. If a goods shortage persists, inspect each actual producer, market and consumer rather than building additional empty storage.
+
+Schools now use 30 goods and generate 10 waste per teaching day (formerly 75 and 25). Universities use 150 goods and generate 50 waste (formerly 750 and 250). These changes retain technology and skill-training rates. A pottery producing 35 goods can nominally cover one school, but a university still needs several producers or imports.
+
 ### 3.2 Homes and people
 
 - Homes come in tiers: low, medium and high. Each tier has variants. Richer tiers need more food, goods and services. [notes]
@@ -50,7 +58,7 @@ A building runs at a fraction of its capacity. Its **activity** depends on how m
 - **Unemployed** people have no job. The advisor counts only housed people for unemployment. [notes]
 - Occupancy and electricity are separate: an occupied home can lack power. A shortage affects its living conditions and consumption; do not confuse the powered-home count with population or housing capacity. The advisor warns about homes without power. [34.3]
 
-- **Home sizes.** The original homes hold **50, 100 or 200 people**. A second, denser tier unlocks at 30% technology and holds **100, 200 or 400**. Apartment blocks hold **600**. Dachas, villas, luxury apartments and skyscrapers start at **70, 90, 355 and 680**. [34.2]
+- **Home sizes.** The original homes hold **50, 100 or 200 people**. A second, denser tier unlocks at 30% technology and holds **100, 200 or 400**. Apartment blocks hold **600**. Dachas, Gothic homes, villas, luxury apartments and skyscrapers start at **70, 80, 90, 355 and 680**. [34.2]
 - **Development.** Homes improve from L1 to L3 as land value and services allow, and each level above L1 adds 10% capacity (section [16.3](Technology-and-Development#163-development-levels)). [34.2]
 
 ### 3.3 Money

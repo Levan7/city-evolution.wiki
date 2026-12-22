@@ -12,7 +12,7 @@
 
 ## 28. Version notes and known limits
 
-- This wiki targets **Preview 34 Hotfix 3 / v0.34.3-preview**. Items explicitly marked [34.3] were checked against that release source. Earlier [34.2], [code] and [notes] values are inherited where not independently rechecked; consult the in-game Help if a detail disagrees.
+- This wiki targets **Preview 35 / v0.35.0-preview**. New Preview 35 features are documented alongside inherited details. Items explicitly marked [34.3] were checked against that release source. Earlier [34.2], [code] and [notes] values are inherited where not independently rechecked; consult the in-game Help if a detail disagrees.
 - The **Godot port** of the game is a separate project. It has a different interface and fewer systems. This wiki describes the C++ game.
 - Balance (how hard the economy is) is still being tuned. Long-term city sizes are not fully tested.
 - The **interface** can change between versions. Use the in-game Help and tooltips for the current layout.
@@ -47,6 +47,7 @@
 | Preview 34 Hotfix 1 | Real-calendar snow override through January 1; save validation and prioritized mayor access planning. |
 | Preview 34 Hotfix 2 | Readable accumulated snow restored across terrain and objects. |
 | Preview 34 Hotfix 3 | Synchronized visible snow animation frames, stronger tree frost and denser snowfall, scrollable Council advice, first-run folder fixes. |
+| Preview 35 | Goods readiness and education balance, Gothic homes, civic landmarks and protests, residential districts, outline visibility, coastal maps. |
 
 Dates and details are condensed from the release notes. [34.2]
 ---
@@ -54,22 +55,22 @@ Dates and details are condensed from the release notes. [34.2]
 
 ## 31. Source verification and reporting an issue
 
-**Edition target:** [v0.34.3-preview](https://github.com/Levan7/city-evolution/releases/tag/v0.34.3-preview), commit `ba653ad7803c508edd689c7e4e9c2ab529970d54`. The following code locations document the systems refreshed for this edition. Numbers inherited from Hotfix 2 or older notes are retained as historical references rather than represented as freshly audited.
+**Edition target:** [v0.35.0-preview](https://github.com/Levan7/city-evolution/releases/tag/v0.35.0-preview). The following source files describe the current C++ implementation.
 
-- [City setup and controls](https://github.com/Levan7/city-evolution/blob/v0.34.3-preview/src/lincity-ng/GameCouncil.cpp)
-- [Mayor construction, adaptive reserve and ranked routes](https://github.com/Levan7/city-evolution/blob/v0.34.3-preview/src/lincity/autonomous_mayor.cpp)
-- [Limited mayor, approval, election limits](https://github.com/Levan7/city-evolution/blob/v0.34.3-preview/src/lincity/city_evolution.cpp)
-- [Taxes, funding and emergency crews](https://github.com/Levan7/city-evolution/blob/v0.34.3-preview/src/lincity/civic_services.cpp)
-- [District types and bonuses](https://github.com/Levan7/city-evolution/blob/v0.34.3-preview/src/lincity/districts.cpp)
-- [Transit catchments, fares and routes](https://github.com/Levan7/city-evolution/blob/v0.34.3-preview/src/lincity/transit.cpp)
-- [Transit constants](https://github.com/Levan7/city-evolution/blob/v0.34.3-preview/src/lincity/transit.hpp)
-- [Freight network](https://github.com/Levan7/city-evolution/blob/v0.34.3-preview/src/lincity/freight.cpp)
-- [Road power and substation delivery](https://github.com/Levan7/city-evolution/blob/v0.34.3-preview/src/lincity/road_power.cpp)
-- [Weather preferences and holiday period](https://github.com/Levan7/city-evolution/blob/v0.34.3-preview/src/lincity/city_evolution.hpp)
-- [Snow particle rendering and holiday calendar](https://github.com/Levan7/city-evolution/blob/v0.34.3-preview/src/lincity-ng/GameViewEffects.cpp)
-- [Snow sprite layers and animation](https://github.com/Levan7/city-evolution/blob/v0.34.3-preview/src/lincity-ng/GameView.cpp)
-- [Configuration and first-run directories](https://github.com/Levan7/city-evolution/blob/v0.34.3-preview/src/lincity-ng/Config.cpp)
-- [Release history](https://github.com/Levan7/city-evolution/blob/v0.34.3-preview/CHANGELOG.md)
+- [City setup and controls](https://github.com/Levan7/city-evolution/blob/v0.35.0-preview/src/lincity-ng/GameCouncil.cpp)
+- [Mayor construction, adaptive reserve and ranked routes](https://github.com/Levan7/city-evolution/blob/v0.35.0-preview/src/lincity/autonomous_mayor.cpp)
+- [Limited mayor, approval, election limits](https://github.com/Levan7/city-evolution/blob/v0.35.0-preview/src/lincity/city_evolution.cpp)
+- [Taxes, funding and emergency crews](https://github.com/Levan7/city-evolution/blob/v0.35.0-preview/src/lincity/civic_services.cpp)
+- [District types and bonuses](https://github.com/Levan7/city-evolution/blob/v0.35.0-preview/src/lincity/districts.cpp)
+- [Transit catchments, fares and routes](https://github.com/Levan7/city-evolution/blob/v0.35.0-preview/src/lincity/transit.cpp)
+- [Transit constants](https://github.com/Levan7/city-evolution/blob/v0.35.0-preview/src/lincity/transit.hpp)
+- [Freight network](https://github.com/Levan7/city-evolution/blob/v0.35.0-preview/src/lincity/freight.cpp)
+- [Road power and substation delivery](https://github.com/Levan7/city-evolution/blob/v0.35.0-preview/src/lincity/road_power.cpp)
+- [Weather preferences and holiday period](https://github.com/Levan7/city-evolution/blob/v0.35.0-preview/src/lincity/city_evolution.hpp)
+- [Snow particle rendering and holiday calendar](https://github.com/Levan7/city-evolution/blob/v0.35.0-preview/src/lincity-ng/GameViewEffects.cpp)
+- [Snow sprite layers and animation](https://github.com/Levan7/city-evolution/blob/v0.35.0-preview/src/lincity-ng/GameView.cpp)
+- [Configuration and first-run directories](https://github.com/Levan7/city-evolution/blob/v0.35.0-preview/src/lincity-ng/Config.cpp)
+- [Release history](https://github.com/Levan7/city-evolution/blob/v0.35.0-preview/CHANGELOG.md)
 
 
 When filing a bug on [GitHub Issues](https://github.com/Levan7/city-evolution/issues), state:

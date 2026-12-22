@@ -49,6 +49,7 @@ Build from the **Homes** drawer. Capacity is people per building before neighbor
 | Brick homes (Red brick apartments) | 3×3 | $60,000 | 60% | food, goods, low-voltage power, water | labor, waste | 600 people. Apartment block (brick look). |
 | Sand homes (Sand / green apartments) | 3×3 | $60,000 | 60% | food, goods, low-voltage power, water | labor, waste | 600 people. Apartment block (sand and green look). |
 | Dacha | 3×3 | $4,000 | 4% | food, goods, low-voltage power, water | labor, waste | Starts with room for 70 people. A low-rise home that neighborhoods can grow into. |
+| Gothic home | 3×3 | $3,200 | 0–under 25% | food, goods, low-voltage power, water | labor, waste | An early-era home with steep roofs, pointed Gothic windows and space for 80 residents. Place it near roads, markets and water so its residents can reliably obtain supplies and contribute labor. New construction is available before 25% technology; existing historic homes remain in the city after the unlock closes. A Residential district improves desirability when food and water are available and pollution is low. |
 | Villa | 3×3 | $16,500 | 14% | food, goods, low-voltage power, water | labor, waste | Starts with room for 90 people. |
 | Luxury apts. (Luxury apartments) | 3×3 | $38,000 | 35% | food, goods, low-voltage power, water | labor, waste | Starts with room for 355 people. Appears where transit serves the district. |
 | Residential tower (Residential skyscraper) | 3×3 | $79,000 | 62% | food, goods, low-voltage power, water | labor, waste | Starts with room for 680 people. |
@@ -76,8 +77,8 @@ Build from the **Services** drawer.
 
 | Building | Size | Base cost → at 100% tech | Unlocks at | Takes in | Puts out / handles | Notes |
 |---|---|---|---|---|---|---|
-| Elementary School | 2×2 | $10,000 → $260,000 | 0.1% | labor, goods | waste | Trains technicians. Adds 2 technology per teaching day. |
-| University | 3×3 | $20,000 → $520,000 | 15% | labor, goods | waste | Trains engineers. Adds 4 technology per working day. |
+| Elementary School | 2×2 | $10,000 → $260,000 | 0.1% | labor, goods | waste | Trains technicians. Adds 2 technology per teaching day; consumes 30 goods and produces 10 waste. |
+| University | 3×3 | $20,000 → $520,000 | 15% | labor, goods | waste | Trains engineers. Adds 4 technology per working day; consumes 150 goods and produces 50 waste. |
 | Fire Station | 2×2 | $20,000 → $220,000 | 2.2% | labor, goods | waste | A funded station sends crews anywhere it can reach. Roads speed the response. |
 | Hospital (Health Centre) | 2×2 | $100,000 → $300,000 | 11% | labor, goods | waste | Shown as Health Centre. Health cover makes homes more desirable and cuts pollution deaths. |
 | Sports Palace | 2×2 | $2,000 → $8,000 | 1.2% | labor, goods | waste | Sport and entertainment for homes. Needs a market in range if it has no road. |
@@ -213,6 +214,8 @@ Build from the **Civic** drawer.
 | Building | Size | Base cost → at 100% tech | Unlocks at | Takes in | Puts out / handles | Notes |
 |---|---|---|---|---|---|---|
 | Monument | 2×2 | $10,000 → $260,000 | 0% | labor | — | Raises technology growth. Its effect fades to zero as technology nears 40%. |
+| City Hall | 4×4 | $15,000 | 0% | — | citizen demands | A ceremonial civic landmark, limited to one per city. At 25% technology the historic Gothic building automatically changes to the modern design. Query it to see approval, the current demonstration or fire status and leading citizen concerns. Peaceful demonstrations can happen even at high approval. Severe discontent can cause a fire; firefighters suppress it, and rebuilding follows once the incident ends. It grants no production, utility service or income. |
+| Parliament | 4×4 | $65,000 | 60% | — | citizen demands | A modern glass-domed civic landmark, limited to one per city. Its public square hosts demonstrations and its query report shows approval and citizen priorities. Low approval increases unrest risk, including fires at critically low approval. The fire response and reconstruction rules match City Hall. This is a political and architectural landmark rather than a source of labor, tax income or industrial output. |
 | Rocket Pad | 4×4 | $700,000 → $2,100,000 | 75% | labor, goods, steel | waste | Five successful unmanned launches are needed before an evacuation. Evacuating ends the game. |
 | Church | 3×3 | $6,000 | 0% | labor, goods | — | Takes 2 labor and 1 goods a day. Adds 1 technology a day while open. Raises mood nearby. |
 | Airport (Regional airport) | 6×6 | $180,000 | 50% | labor, goods, low-voltage power, water | waste | Each operating day: 60 labor, 30 water, 200 low-voltage power, 20 goods. Makes 4 waste. Planes fly in from off the map. |
