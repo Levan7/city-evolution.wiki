@@ -37,6 +37,8 @@ A commute is **home → walk to stop → ride → walk to destination**, with ca
 
 Default fare is $1 for bus and $2 for rail/metro/elevated; fares can be adjusted up to $10. Higher fares can reduce passenger demand, so watch riders and revenue together. A line may be connected but unstaffed or unused.
 
+**Visible service (Preview 36):** buses and early-era horse carriages shuttle along actual connected street paths between staffed stops, pausing at endpoints. Several shuttles can cover a network (up to 32 visual routes per connected network); the animation represents service, not an individual passenger roster.
+
 **How to diagnose a bus route:** open **Transport report**. If disconnected, inspect both endpoints and the continuous route; if unstaffed, inspect labor/power; if connected and staffed with very few trips, inspect reachable homes/workplaces/shops, local walking alternatives, distance, fare and endpoint capacity.
 
 ### 8.3 Rail, metro and elevated lines

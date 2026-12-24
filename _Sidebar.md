@@ -9,6 +9,7 @@
 - [Power and clean grid](Power-and-Utilities)
 - [Technology, land value and map views](Technology-and-Development)
 - [Nature, weather and regional events](Nature-and-Weather)
+- [Soundtrack and audio settings](Soundtrack-and-Audio)
 - [Building catalogue](Building-Catalogue)
 - [Illustrated building and tool encyclopedia](Illustrated-Building-Index)
 - [Practical strategies and layouts](Strategy-Guide)

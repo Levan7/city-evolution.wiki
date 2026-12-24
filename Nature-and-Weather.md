@@ -87,3 +87,7 @@ Achievements are saved with the city and announced when earned. [34.2]
 | Clean grid | The Clean grid goal is met. |
 | Export port | The Export port goal is met. |
 | Tourist destination | A hotel, an airport and at least two attractions (section [20.3](Industry-and-Trade#203-the-tourist-destination-achievement)). |
+
+### Civic buildings in winter
+
+City Hall, Parliament, the courthouse and municipal bank use the existing building snow masks, day/night lighting and weather effects. Weather changes the visual surfaces; it does not change the independent crime, court and banking formulas.

@@ -60,11 +60,19 @@ The fifth City Hall tab (older versions call it *Sky*, then *Sky & Goals*) is no
 ---
 
 
-### 5.6 Civic landmarks and public demonstrations (Preview 35)
+### 5.6 Civic landmarks and public demonstrations (Preview 36)
 
-The City Hall management button remains available whether or not you build a physical hall. The new City Hall and Parliament are ceremonial buildings, with no resource requirements or economic bonuses. Build them from Civic, then use Query on the building to see the city's approval rating, current status and the leading citizen advisory concerns. City Hall is Gothic below 25% technology and modern thereafter; Parliament unlocks at 60%. Only one of each may exist.
+The City Hall management button remains available whether or not you build a physical hall. The City Hall and Parliament are ceremonial landmarks, with no resource requirements or direct economic bonuses. Query them to see approval, police protection, current status and leading citizen concerns. Only one of each may exist.
 
-Peaceful demonstrations are normal even in well-run cities. Each month, the chance of a demonstration at a landmark is 4% at approval 65 or higher, 12% at 40–64, 35% at 20–39, and 60% below 20. At approval below 20, a demonstration has a 15% chance of becoming a civic fire. The emergency service handles it as a real fire incident; if left unattended it can become ruined. Reconstruction starts after suppression and takes 30 game days. City Hall rebuilds in the appropriate architectural era. Improve the problems in the advisory report rather than relying on landmarks to boost approval.
+**Historic preservation:** a Gothic City Hall does not automatically modernize when technology reaches 25%. If protesters start a fire and it completely ruins the hall, the rebuilt design becomes modern at 25% technology or higher. If firefighters save the building, it remains Gothic; if an ordinary fire ruins it, it rebuilds in its existing style. A new hall placed at high technology starts modern. Parliament remains modern.
+
+Demonstrations are normal even in well-run cities. The monthly chance is 4% at approval 65 or higher, 12% at 40–64, 35% at 20–39 and 60% below 20. Crowds animate and hold signs. A demonstration can escalate into a fire when approval is poor or effective police protection is low. Police coverage depends on budget, supplies, distance, accessible routes and crews already responding. Fund police and fire services, provide access, and address citizens' concerns. Once a ruined landmark's fire is extinguished, rebuilding takes 30 game days.
+
+### 5.7 Crime, theft and justice
+
+Crime risk incorporates joblessness, education, bank stress and public-service coverage, with local police protection affecting the likelihood of theft. The news identifies the named district (or map coordinates) and a modeled contributing risk. Theft removes up to five goods from a residence's actual inventory; the police dispatch to the incident, and a successful resolution restores stolen stock up to the home's available capacity. The visual thief and police response represent the incident. A staffed courthouse improves citywide justice coverage, wellbeing and investigations.
+
+See **F7 → Law / Bank** for crime reports, solved thefts, justice coverage and financial investigations. See the [Budget guide](Economy-and-Budget#44-law--bank-tab-preview-36) for corruption and banking.
 
 ## 6. Districts
 

@@ -12,6 +12,7 @@
 - [4.1 Taxes tab](#41-taxes-tab)
 - [4.2 Services tab](#42-services-tab)
 - [4.3 Automation tab](#43-automation-tab)
+- [4.4 Law / Bank tab](#44-law--bank-tab-preview-36)
 - [7. Skills, workers and factories](#7-skills-workers-and-factories)
 - [7.1 The workforce](#71-the-workforce)
 - [7.2 What needs skilled workers](#72-what-needs-skilled-workers)
@@ -75,7 +76,7 @@ The Budget window shows last month (or a monthly baseline if no measured month i
 
 ## 4. Taxes and the Budget window
 
-Open the window with **F7**. It has three tabs.
+Open the window with **F7**. It has four tabs.
 
 ### 4.1 Taxes tab
 
@@ -125,6 +126,15 @@ Each funding change in the window applies at once. Changing a dial by hand switc
 - **Mayor: area, budget and pace.** Opens City Hall's Mayor page.
 - **Cash reserve.** The amount the automatic systems keep in the treasury.
 - **Flu transmission** on or off. See section [7.4](#74-flu-and-pollution-illness).
+
+
+### 4.4 Law / Bank tab (Preview 36)
+
+- **Corruption:** in a city with at least 100 residents, three consecutive months below 40% police funding or without staffed police can trigger a scandal. Missing funds are deducted from the actual treasury and recorded as a fiscal expense; the first scandal displays a warning and subsequent losses appear in news. Restore funding to at least 60%, supply police stations and build staffed courts. Investigations return part of the outstanding amount each month, faster with justice coverage.
+- **Courts:** build a courthouse from Civic at 8% technology. Each working court covers up to 3,000 residents, requires labor and goods, and has modest operating costs. Court coverage improves approval, lowers crime risk and accelerates investigations; it complements police rather than replacing them.
+- **Municipal banks:** unlock at 20% technology. Each staffed bank supports a notional loan portfolio of up to $50,000, also limited to $100 per resident. The default annual lending rate is 5%; it is adjustable from 1% to 25%. Interest enters the treasury monthly, and defaults create monthly losses. Rates above 8% increase default risk nonlinearly, especially with unemployment and low approval. Banking stress reduces wellbeing and residential desirability. Keep the rate sustainable and check monthly net revenue rather than maximizing interest.
+- These are aggregate simulation rules: the current version does not track individual debt, deposits or household credit histories.
+
 
 ---
 
