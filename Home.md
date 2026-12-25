@@ -1,14 +1,21 @@
 # City Evolution Wiki
 
-**Player guide · Preview 36 — Law, Order & Finance**
+**Player guide · Preview 37 — Meet the Advisors**
 
 Build a city from a quiet settlement into a connected regional economy. Manage food and water, power, jobs, industry, trade, public services, transportation, technology, neighborhoods and taxes—or give the Mayor responsibility for some of those decisions.
 
 [Download the game](https://github.com/Levan7/city-evolution/releases) | [Source code](https://github.com/Levan7/city-evolution) | [Issues](https://github.com/Levan7/city-evolution/issues)
 
-![City Evolution](https://raw.githubusercontent.com/Levan7/city-evolution/v0.36.0-preview/data/images/evolution/city-menu.png)
+![City Evolution](https://raw.githubusercontent.com/Levan7/city-evolution/v0.37.0-preview/data/images/evolution/city-menu.png)
 
-## What's new in Preview 36
+## What's new in Preview 37
+
+- Meet the [nine advisors](Advisors) and inspect the local causes of shortages, illness and service gaps.
+- Choose one of [ten five-year plans](City-Hall-and-Politics#10-five-year-plans). Approve it to let the mayor build, then follow progress through the next election.
+- Follow medical carriages and ambulances from health centres and regional hospitals to sick households.
+- Switch between [Default and Classic music](Soundtrack-and-Audio) from Settings.
+
+## Also in Preview 36
 
 - Historical Gothic City Hall preservation; animated protests and unrest fires depend on local police protection.
 - Crime reports with neighborhood names, theft, police response, courts and recoverable corruption losses.
@@ -49,7 +56,7 @@ Build a city from a quiet settlement into a connected regional economy. Manage f
 
 ## Version and accuracy
 
-This edition targets [v0.36.0-preview](https://github.com/Levan7/city-evolution/releases/tag/v0.36.0-preview). Preview 36 mechanics and artwork are documented alongside earlier inherited reference details. Check in-game Help for exact settings and see [Versions and sources](Versions-and-Sources) for verification and limitations.
+This edition targets [v0.37.0-preview](https://github.com/Levan7/city-evolution/releases/tag/v0.37.0-preview). Preview 37 mechanics and artwork are documented alongside earlier inherited reference details. Check in-game Help for exact settings and see [Versions and sources](Versions-and-Sources) for verification and limitations.
 
 City Evolution is developed by Levan at Biscuit Maker Games. The original LinCity-NG source, assets, author acknowledgments and licenses are credited separately in the game and [project repository](https://github.com/Levan7/city-evolution).
 

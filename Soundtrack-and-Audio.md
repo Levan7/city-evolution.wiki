@@ -18,15 +18,9 @@ The new tracks are stereo 48 kHz Ogg Vorbis. Their measured integrated loudness 
 
 Open **Settings** from the main menu. Background Music toggles playback; its minus and plus buttons change the music volume independently of sound effects. The left and right arrows switch tracks.
 
-## Classic soundtrack
+## Choosing a soundtrack
 
-To listen to the remastered LinCity-NG tracks instead, close the game, locate the game's configuration file and change the music theme setting to:
-
-```xml
-<musicTheme>classic</musicTheme>
-```
-
-Restart the game. Use `default` to return to the ambient soundtrack. Back up the configuration before editing it. The classic music retains Robert van Herk's and Pronobozo's original artist credits; the original project acknowledgments remain in **About / Credits → Upstream credits**.
+In **Settings**, click **Soundtrack** to alternate between **Default** (City Evolution ambient music) and **Classic** (the remastered LinCity-NG tracks by Robert van Herk and Pronobozo). Select **Ok** to return. The choice is saved in game preferences and applies across cities. Playback changes immediately if music is enabled. Changing playlists preserves mute and volume.
 
 ## Troubleshooting
 

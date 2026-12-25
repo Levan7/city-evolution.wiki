@@ -28,6 +28,8 @@ Open the mayor from the **Mayor** button (top right) or City Hall > Mayor.
 - **Mayor ON:** the mayor builds inside his area and budget.
 - **Mayor OFF:** the mayor only gives advice and builds nothing. Turning it off is the safe way to play entirely by hand.
 
+**Approving a [five-year plan](City-Hall-and-Politics#10-five-year-plans) turns the mayor on.** He can start building at the next monthly review. Drafting a plan leaves control unchanged. Review **Auto-approve plans** before leaving an unapproved draft with an active mayor.
+
 ### 9.2 Where he works (area)
 
 - **Whole city.** Default.
@@ -52,6 +54,8 @@ These are the limits. He may build fewer if he has no needs, no money or no perm
 - **Limited-control reserve:** he refuses construction that would leave less than **$25,000**, regardless of the adjustable Budget reserve. This is not a rule for full autonomy. [34.3]
 - **Yearly mandate limit:** he stops once his yearly budget is spent.
 
+An active plan uses its own budget from $5,000 to $2,000,000 per year. This is a spending ceiling. The treasury must still cover purchases. Money the mayor has already spent this calendar year counts against the cap. The plan review tracks spending on plan projects.
+
 ### 9.5 Permissions
 
 - **Basic services** (schools, clinics, fire stations and similar): allowed or blocked.
@@ -69,12 +73,12 @@ Turning a permission off makes him skip that kind of building, even inside a fiv
 
 ### 9.7 Full autonomy
 
-**Full autonomy** (Budget > Automation or City Hall > Mayor) enables the broader planner, gives service/park/road permissions, selects Fast pace and enables automatic taxes and funding. It can start immediately, using normal building costs and requirements; the selected work area still matters. The yearly construction cap is inactive. [34.3]
+**Full autonomy** (Budget > Automation or City Hall > Mayor) enables the broader planner, gives service/park/road permissions, selects Fast pace and enables automatic taxes and funding. It can start immediately, using normal building costs and requirements; the selected work area still matters. An approved plan applies its annual spending limit in both modes. Outside an active plan full autonomy uses cash and its adaptive reserve.
 
 | | Advice only | Limited control | Full autonomy |
 |---|---|---|---|
 | Constructs buildings | No | Within mandate | Within mandate |
-| Annual mayor spending cap | — | Enforced | Inactive |
+| Annual mayor spending cap | — | Enforced | During an approved plan |
 | Construction cash protection | — | Fixed $25,000 | Adaptive reserve plus fiscal runway |
 | Road planning | Advice | Connect isolated sites | Reconnect supply chains and prioritize needs |
 | Tax and service automation | Independently set | Independently set | Enabled when activated |
@@ -89,6 +93,8 @@ Turning a permission off makes him skip that kind of building, even inside a fiv
 *Illustrative example:* a 300-resident village with $8,000 in cash protects $800 under full autonomy; limited mode would make no construction because it cannot keep $25,000. This difference is intentional: full autonomy can help a small village establish a supply chain.
 
 **Turning automation off:** switching off full autonomy returns to limited mayor rules. To prevent all automatic construction, also turn the Mayor OFF. To control financial policy yourself, verify Auto taxes and Auto funding are off as well. Do not assume that one toggle disables the other systems. [34.3]
+
+The [advisor directory](Advisors) covers all 101 tools. The autonomous planner checks local demand and supplier recipes, including selected factories, farms and workshops. Site-specific tools, manual controls and destructive actions remain under player control. A tool appearing in a briefing does not guarantee automatic placement.
 
 ### 9.8 Road repair and connection priorities
 

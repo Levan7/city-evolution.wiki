@@ -3,6 +3,7 @@
 - [Getting started and controls](Getting-Started)
 - [Economy, taxes and public funding](Economy-and-Budget)
 - [City Hall, districts, plans and politics](City-Hall-and-Politics)
+- [Advisors and appointments](Advisors)
 - [Mayor and autonomy](Mayor-and-Autonomy)
 - [Transport and freight](Transport-and-Freight)
 - [Industry, mines, ports and tourism](Industry-and-Trade)

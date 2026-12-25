@@ -15,7 +15,7 @@
 - [6.2 District types and their effects](#62-district-types-and-their-effects)
 - [10. Five-year plans](#10-five-year-plans)
 - [10.1 How a plan works](#101-how-a-plan-works)
-- [10.2 The three focuses](#102-the-three-focuses)
+- [10.2 Ten plan focuses](#102-ten-plan-focuses)
 - [10.3 Plan rules that matter](#103-plan-rules-that-matter)
 - [24. Happiness, approval and elections](#24-happiness-approval-and-elections)
 
@@ -32,7 +32,7 @@ Shows happiness, elections, businesses, the workforce and the advisor messages.
 - **Happy people:** the approval rating. Elections report it. [code]
 - **Homes with electricity:** how many homes have power.
 - **Workforce:** how many technicians and engineers exist, how many are needed, and how much of the need is met.
-- **All advice (what to fix):** opens the full advice list with numbers and causes. Read this when something is wrong. Hotfix 3 also added scrolling to the overview advice area. [34.3]
+- **[Advisors](Advisors)** opens the nine departments. Choose an office to inspect local problems, its tools or a proposed plan. Select **All advice** for the combined report.
 - **Rename the city.** Type a new name and press Enter. The name is saved with the city.
 
 ### 5.2 Districts
@@ -115,29 +115,32 @@ The mayor can propose a **five-year plan** for the city. You decide whether it r
 
 ### 10.1 How a plan works
 
-1. Once you have a few homes, the mayor **proposes a plan** and shows it in City Hall > **Plan**.
-2. The plan shows the **focus**, the **reason**, the **goals** for five years, the **cost** and the **budget per year**. Nothing is built yet.
-3. You can:
-   - **Approve** the plan. The mayor then builds toward its goals and his permissions are set for it.
-   - **Reject** it. The mayor waits a year before proposing again.
-   - **Change the focus** (the button shows the focus, for example "Focus: Technology hub").
-   - Change the **budget** in steps of 10%.
-   - Turn on **Auto-approve plans** so the mayor approves his own plans. This only works while the mayor is ON.
-4. After **five years** the plan is reviewed. The report marks each goal as met or missed, and compares spending with the estimate. Then the mayor's previous settings are restored.
+1. The mayor can propose a plan at a monthly review once there are at least four homes in the work area and residents in the city. You can also draft one from [Advisors](Advisors).
+2. Review the targets, reasons and estimated cost. Change the focus, adjust the annual budget in 10% steps with a $5,000 minimum step, or reject the proposal. After rejection automatic proposals wait one year.
+3. **Approval switches the mayor on, even if he was off.** Close City Hall and let the simulation run. The mayor works toward the targets each month. The selected area and permissions still apply. You may also build toward the targets yourself.
+4. **Auto-approve** requires the mayor to be on. It may authorize a pending draft at the next monthly review. During an active plan you can adjust spending or stop the mayor, but the focus stays locked.
+5. After five years the review scores the targets and compares project spending with the estimate. The previous budget returns. A mayor switched off by the player stays off. A mayor who was off before approval returns to advice only.
 
-### 10.2 The three focuses
+### 10.2 Ten plan focuses
 
-- **Livable city.** Basics first: schools, clinics and parks. Good when the city is still small.
-- **Skills and education.** More schools and a university, to train technicians and engineers.
-- **Technology hub.** One technology campus once you have a university and schools, to employ the graduates.
-
-Changing focus changes the goals and the cost. Once a plan is approved, the focus is **locked** until the five-year review. [code]
+| Focus | What the mayor aims to build or achieve |
+|---|---|
+| Livable city | Schools and parks, with earlier healthcare when illness is present. Also targets 70% approval. |
+| Skills and education | Schools and a university. Allow four schools per university and time for graduates to enter the workforce. |
+| Technology hub | Education and a technology campus. The campus can wait for 20 engineers or three elapsed years. |
+| Industry | A supply chain chosen from local gold, timber, ore, coal and technology. Possibilities include a commune with pottery, a wood farm with sawmill, or a producer with a warehouse. |
+| Housing | Two additional homes and a market if one is missing. |
+| Public transit | Two bus stops. Check they share a street network and have staff. |
+| Law and order | A police station and courthouse. Check funding and supplies separately. |
+| Clean city | Two parks and a recycling centre. |
+| Basic utilities | A well and a windmill. Check underground water and electrical connections. |
+| Recovery | A market, or a farm if the area already has a market. The review also checks for nonnegative cash and operating balance. |
 
 ### 10.3 Plan rules that matter
 
 - A plan respects the same permission switches as the mayor. If Basic services is blocked, it will not build schools, even if the plan needs them. [code]
 - A finished plan never gives the mayor more authority than you left him with. [code]
-- A technology campus waits until enough engineers exist, so it does not stand empty. [code]
+- Elections review the cabinet every four years. The five-year plan retains its original deadline and targets through an election.
 
 ---
 
