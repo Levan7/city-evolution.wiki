@@ -69,6 +69,8 @@ Schools now use 30 goods and generate 10 waste per teaching day (formerly 75 and
 - **Costs** come from building upkeep (running costs), services, social support and construction.
 - The **cash reserve** is the minimum you want in the treasury. The Budget reserve defaults to **$25,000**. The limited mayor separately protects a fixed $25,000 and obeys his annual cap; full autonomy uses an adaptive reserve and a deficit buffer instead (section [9.7](Mayor-and-Autonomy#97-full-autonomy)). The reserve informs tax/funding decisions; it does not prevent all ordinary expenses or manual spending. [34.3]
 
+Crossing into debt no longer opens a repeated warning dialog. A deduplicated City Times notice directs players to the Finance Advisor, while genuinely unaffordable purchases still show a warning.
+
 The Budget window shows last month (or a monthly baseline if no measured month is available): revenue, running costs and balance. The annual financial statistics are a separate historical view. [34.3]
 
 ---
@@ -184,7 +186,7 @@ Flu values are game tuning, not medical advice or a model of any real disease.
 - Fire stations, health centres and police stations send **crews** to incidents.
 - Crews travel along roads. Roads are fastest, congested roads slow them, open land and trees slow them more. Water needs a usable crossing.
 - **Funding sets crew count:** a funded, non-evacuating station can dispatch up to max(1, funding ÷ 50 rounded down), subject to incidents and routing; 100% supports two crews, 150% three, 200% four. A zero-funded station cannot dispatch. [34.3]
-- Fires in new buildings must be reached within about 600 simulated days, or the building burns. A burning building stops producing, but its residents still count. [notes]
+- Fire stations can be built at 0% technology. Ordinary unanswered fires destroy buildings after 600 game days; remaining flames and smoke clear naturally within another 400 days. Civic landmarks have a faster 120-day destruction and 240-day natural burnout timeline, followed by 30 game days of rebuilding. Firefighters can prevent destruction or clear the fire sooner.
 
 ---
 
@@ -197,7 +199,7 @@ These buildings provide services. Their **funding** is set in the Budget > Servi
 
 - **Schools and universities.** Train skilled workers. See section [7](#7-skills-workers-and-factories).
 - **Health centres.** Recovery from illness; ambulances.
-- **Fire stations.** Crews fight fires. Funding sets crew count.
+- **Fire stations.** Available at 0% technology. Crews fight fires; funding sets crew count.
 - **Police stations.** Staffed police reduce incident risk. [notes]
 - **Church.** $6,000, 3 by 3 tiles, no technology needed. It takes 2 labour and 1 goods a day, gives +1 technology point a day while it works, and raises the mood of homes within about 8 tiles. A closed church gives no benefit. [notes]
 - **Parks and monuments.** Green space and approval. [notes]

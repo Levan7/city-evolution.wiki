@@ -1,12 +1,20 @@
 # City Evolution Wiki
 
-**Player guide · Preview 38 Hotfix 1 — Audio & Terrain Balance**
+**Player guide · Preview 38 Hotfix 2 — Construction & Civic Fixes**
 
 Build a city from a quiet settlement into a connected regional economy. Manage food and water, power, jobs, industry, trade, public services, transportation, technology, neighborhoods and taxes—or give the Mayor responsibility for some of those decisions.
 
 [Download the game](https://github.com/Levan7/city-evolution/releases) | [Source code](https://github.com/Levan7/city-evolution) | [Issues](https://github.com/Levan7/city-evolution/issues)
 
-![City Evolution](https://raw.githubusercontent.com/Levan7/city-evolution/v0.38.1-preview/data/images/evolution/city-menu.png)
+![City Evolution](https://raw.githubusercontent.com/Levan7/city-evolution/v0.38.2-preview/data/images/evolution/city-menu.png)
+
+## Preview 38 Hotfix 2
+
+- Construction has an audible confirmation for every manually placed building, route and City Park; effects are 7% quieter than Hotfix 1 with music unchanged.
+- Middle mouse panning works while selecting City Parks and districts.
+- Debt warnings appear in City Times rather than repeatedly interrupting construction.
+- Gothic homes and City Hall have more compact artwork, with their original footprints.
+- [Fire stations](Economy-and-Budget#75-emergency-crews-and-incidents) unlock at 0% technology. Fires burn out naturally; ruined civic landmarks rebuild even without firefighters.
 
 ## Preview 38 Hotfix 1
 
@@ -69,7 +77,7 @@ Build a city from a quiet settlement into a connected regional economy. Manage f
 
 ## Version and accuracy
 
-This edition targets [v0.38.1-preview](https://github.com/Levan7/city-evolution/releases/tag/v0.38.1-preview). Preview 38 mechanics and artwork are documented alongside earlier inherited reference details. Check in-game Help for exact settings and see [Versions and sources](Versions-and-Sources) for verification and limitations.
+This edition targets [v0.38.2-preview](https://github.com/Levan7/city-evolution/releases/tag/v0.38.2-preview). Preview 38 mechanics and artwork are documented alongside earlier inherited reference details. Check in-game Help for exact settings and see [Versions and sources](Versions-and-Sources) for verification and limitations.
 
 City Evolution is developed by Levan at Biscuit Maker Games. The original LinCity-NG source, assets, author acknowledgments and licenses are credited separately in the game and [project repository](https://github.com/Levan7/city-evolution).
 

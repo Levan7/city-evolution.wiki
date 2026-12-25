@@ -21,9 +21,9 @@ The new tracks are stereo 48 kHz Ogg Vorbis. Their measured integrated loudness 
 
 Open **Settings** from the main menu. Background Music toggles playback; its minus and plus buttons change the music volume independently of sound effects. The left and right arrows switch tracks.
 
-## Preview 38 Hotfix 1 audio balance
+## Preview 38 Hotfix 2 audio balance
 
-Ordinary effects are restored to 90% of their pre-Preview 38 gain at the same SoundFX setting. Music gains are 10% higher than in Preview 38 (about 0.83 dB). New installations start with Music at 80% and SoundFX at 100%. Existing settings are preserved; if your SoundFX slider is still at 80%, raise it to 100% to hear the full restored effects. Rain and storms retain their relative emphasis and gentle fade.
+Ordinary effects are 7% quieter than Hotfix 1 at the same SoundFX setting (83.7% of their pre-Preview 38 gain). Every successful manual building and route placement, including City Parks and water placement, uses the shared construction cue rather than depending on individual building sounds. Music gains are 10% higher than in Preview 38 (about 0.83 dB). New installations start with Music at 80% and SoundFX at 100%. Existing settings are preserved; if your SoundFX slider is still at 80%, raise it to 100% to hear the full restored effects. Rain and storms retain their relative emphasis and gentle fade.
 
 Both soundtracks use the same music mapping. Recordings are unchanged. Smooth linked-channel peak protection compresses loud overlapping samples without a persistent volume reduction. Each control can still be reduced to zero for silence.
 

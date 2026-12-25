@@ -64,7 +64,7 @@ These changes apply only to newly generated terrain. Existing city saves and the
 - **Sunlight for solar** (City Outlook) shows how much sun reaches solar plants right now.
 - The **People visible** toggle shows or hides walking residents.
 
-The new Gothic home, both styles of City Hall and Parliament participate in the existing seasonal snow overlays, rainy weather and night lighting. Snow coverage is intended to preserve visible roofs and building identity.
+The new Gothic home, both styles of City Hall and Parliament participate in the existing seasonal snow overlays, rainy weather and night lighting. Snow coverage is intended to preserve visible roofs and building identity. Hotfix 2 reduces the Gothic home and City Hall sprite heights without changing their footprints; the snow layers and lights follow the resized artwork.
 
 ### 21.3 Regional events
 
