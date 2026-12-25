@@ -2,21 +2,30 @@
 
 [Wiki home](Home) · [Version notes](Versions-and-Sources)
 
-## Preview 36 ambient soundtrack
+## Default ambient soundtrack
 
-The default soundtrack now consists of three original 150-second instrumental pieces created for City Evolution with OpenAI Sound. The music is arranged for extended city-building sessions rather than loud, foreground listening.
+The default soundtrack now consists of six original 150-second instrumental pieces (15 minutes in total) created for City Evolution with OpenAI Sound. The music is arranged for extended city-building sessions rather than loud, foreground listening.
 
 | Track | Mood | Length |
 |---|---|---:|
 | A City Breathing | Calm, warm pads, soft piano and atmospheric texture | 2:30 |
 | First Light | Serene and spacious | 2:30 |
 | Winter Horizon | Slow and contemplative | 2:30 |
+| River Windows | Quiet, spacious reflections | 2:30 |
+| The Last Tram | A gentle evening pulse | 2:30 |
+| Gardens Above the City | Airy layers over a slow swell | 2:30 |
 
 The new tracks are stereo 48 kHz Ogg Vorbis. Their measured integrated loudness is around −24 to −25 LUFS, with true peaks well below clipping and gentle opening and closing fades. The original game tracks were also remastered to approximately −24 LUFS, keeping their original artists and music.
 
 ## Music controls
 
 Open **Settings** from the main menu. Background Music toggles playback; its minus and plus buttons change the music volume independently of sound effects. The left and right arrows switch tracks.
+
+## Preview 38 audio balance
+
+The in-game mix brings the music closer to its mastered level and gives effects more room beneath it. New installations start with music and sound effects at 80%. Existing volume settings are preserved, but the new gain mapping applies to them as well. At the previous 50% music setting, playback is about 3.8 dB louder. Even with SoundFX turned up to 100%, the peak gain of ordinary effects is lower than in earlier previews. Rain and storms fade in and out at a quieter level and continue to follow the SoundFX setting.
+
+The two playlists use the same volume mapping. The original audio files are unchanged by this balance adjustment. Each control can still be reduced to zero for silence. If you prefer a particularly quiet city, try Music at 75–80% and SoundFX at 50–70%.
 
 ## Choosing a soundtrack
 
