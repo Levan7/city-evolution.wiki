@@ -27,9 +27,20 @@
 ---
 
 
-### Large coastal maps (Preview 35)
+### Large coastal maps (Preview 38 Hotfix 1)
 
-New natural terrain maps of 150×150 tiles or more have a navigable, winding coastline along the southern edge and wider rivers. At 300×300 and above, rivers widen further. The coast uses the existing water and navigation rules, so it can support waterfront trade where the port placement rules allow. The flat barren sandbox and existing saved terrain are unchanged; there is no separate saltwater ecosystem yet.
+New natural terrain maps of 150×150 tiles or more have a navigable, winding coastline along the southern edge. The coastal band now scales with map size, approximately as follows:
+
+| Map size | Approximate coastal band |
+|---|---:|
+| 150×150 | 4.5% |
+| 200×200 | 6% |
+| 300×300 | 9% |
+| 400×400 | 12% |
+
+Rivers and estuaries add a variable amount of water. Medium maps keep natural, narrower rivers and substantially more contiguous land. Tiny disconnected surface-water patches (fewer than 12 tiles) are removed before ecology is generated, and wet soil no longer randomly becomes a water tile. Underground water remains available. Ports still obey their existing placement and navigation rules.
+
+These changes apply only to newly generated terrain. Existing city saves and the flat barren sandbox are unchanged. In an existing city, the bulldozer can clear unwanted water tiles manually.
 
 ## 21. Seasons, weather and regional events
 

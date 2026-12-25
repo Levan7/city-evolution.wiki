@@ -12,7 +12,7 @@
 
 ## 28. Version notes and known limits
 
-- This wiki targets **Preview 38 / v0.38.0-preview**. New Preview 38 features are documented alongside inherited details. Items explicitly marked [34.3] were checked against that release source. Earlier [34.2], [code] and [notes] values are inherited where not independently rechecked; consult the in-game Help if a detail disagrees.
+- This wiki targets **Preview 38 Hotfix 1 / v0.38.1-preview**. New Preview 38 features are documented alongside inherited details. Items explicitly marked [34.3] were checked against that release source. Earlier [34.2], [code] and [notes] values are inherited where not independently rechecked; consult the in-game Help if a detail disagrees.
 - The **Godot port** of the game is a separate project. It has a different interface and fewer systems. This wiki describes the C++ game.
 - Balance (how hard the economy is) is still being tuned. Long-term city sizes are not fully tested.
 - The **interface** can change between versions. Use the in-game Help and tooltips for the current layout.
@@ -51,6 +51,7 @@
 | Preview 36 | Historical City Hall preservation, policing and animated theft, corruption investigations, courts, municipal banking, connected bus shuttles, accounting fixes, new ambient music, remastered classic soundtrack and renewed project credits. |
 | Preview 37 | Nine advisory departments, election appointments, ten five-year plans, supplier decisions, medical dispatch and a soundtrack selector. |
 | Preview 38 | Personal advisor introductions, three new pieces of ambient music, a rebalanced audio mix, Christmas through January 15 and midnight fireworks. |
+| Preview 38 Hotfix 1 | Restored effects, 10% music lift, peak protection and land-rich terrain generation. |
 
 Dates and details are condensed from the release notes. [34.2]
 ---
@@ -58,26 +59,26 @@ Dates and details are condensed from the release notes. [34.2]
 
 ## 31. Source verification and reporting an issue
 
-**Edition target:** [v0.38.0-preview](https://github.com/Levan7/city-evolution/releases/tag/v0.38.0-preview). The following source files describe the current C++ implementation.
+**Edition target:** [v0.38.1-preview](https://github.com/Levan7/city-evolution/releases/tag/v0.38.1-preview). The following source files describe the current C++ implementation.
 
-- [Advisor reports](https://github.com/Levan7/city-evolution/blob/v0.38.0-preview/src/lincity/advisors.cpp)
-- [Plan targets and approval](https://github.com/Levan7/city-evolution/blob/v0.38.0-preview/src/lincity/mayor_plan.cpp)
-- [City setup and controls](https://github.com/Levan7/city-evolution/blob/v0.38.0-preview/src/lincity-ng/GameCouncil.cpp)
-- [Mayor construction, adaptive reserve and ranked routes](https://github.com/Levan7/city-evolution/blob/v0.38.0-preview/src/lincity/autonomous_mayor.cpp)
-- [Limited mayor, approval, election limits](https://github.com/Levan7/city-evolution/blob/v0.38.0-preview/src/lincity/city_evolution.cpp)
-- [Taxes, funding and emergency crews](https://github.com/Levan7/city-evolution/blob/v0.38.0-preview/src/lincity/civic_services.cpp)
-- [District types and bonuses](https://github.com/Levan7/city-evolution/blob/v0.38.0-preview/src/lincity/districts.cpp)
-- [Transit catchments, fares and routes](https://github.com/Levan7/city-evolution/blob/v0.38.0-preview/src/lincity/transit.cpp)
-- [Transit constants](https://github.com/Levan7/city-evolution/blob/v0.38.0-preview/src/lincity/transit.hpp)
-- [Freight network](https://github.com/Levan7/city-evolution/blob/v0.38.0-preview/src/lincity/freight.cpp)
-- [Road power and substation delivery](https://github.com/Levan7/city-evolution/blob/v0.38.0-preview/src/lincity/road_power.cpp)
-- [Weather preferences and holiday period](https://github.com/Levan7/city-evolution/blob/v0.38.0-preview/src/lincity/city_evolution.hpp)
-- [Snow particle rendering and holiday calendar](https://github.com/Levan7/city-evolution/blob/v0.38.0-preview/src/lincity-ng/GameViewEffects.cpp)
-- [Snow sprite layers and animation](https://github.com/Levan7/city-evolution/blob/v0.38.0-preview/src/lincity-ng/GameView.cpp)
-- [Configuration and first-run directories](https://github.com/Levan7/city-evolution/blob/v0.38.0-preview/src/lincity-ng/Config.cpp)
+- [Advisor reports](https://github.com/Levan7/city-evolution/blob/v0.38.1-preview/src/lincity/advisors.cpp)
+- [Plan targets and approval](https://github.com/Levan7/city-evolution/blob/v0.38.1-preview/src/lincity/mayor_plan.cpp)
+- [City setup and controls](https://github.com/Levan7/city-evolution/blob/v0.38.1-preview/src/lincity-ng/GameCouncil.cpp)
+- [Mayor construction, adaptive reserve and ranked routes](https://github.com/Levan7/city-evolution/blob/v0.38.1-preview/src/lincity/autonomous_mayor.cpp)
+- [Limited mayor, approval, election limits](https://github.com/Levan7/city-evolution/blob/v0.38.1-preview/src/lincity/city_evolution.cpp)
+- [Taxes, funding and emergency crews](https://github.com/Levan7/city-evolution/blob/v0.38.1-preview/src/lincity/civic_services.cpp)
+- [District types and bonuses](https://github.com/Levan7/city-evolution/blob/v0.38.1-preview/src/lincity/districts.cpp)
+- [Transit catchments, fares and routes](https://github.com/Levan7/city-evolution/blob/v0.38.1-preview/src/lincity/transit.cpp)
+- [Transit constants](https://github.com/Levan7/city-evolution/blob/v0.38.1-preview/src/lincity/transit.hpp)
+- [Freight network](https://github.com/Levan7/city-evolution/blob/v0.38.1-preview/src/lincity/freight.cpp)
+- [Road power and substation delivery](https://github.com/Levan7/city-evolution/blob/v0.38.1-preview/src/lincity/road_power.cpp)
+- [Weather preferences and holiday period](https://github.com/Levan7/city-evolution/blob/v0.38.1-preview/src/lincity/city_evolution.hpp)
+- [Snow particle rendering and holiday calendar](https://github.com/Levan7/city-evolution/blob/v0.38.1-preview/src/lincity-ng/GameViewEffects.cpp)
+- [Snow sprite layers and animation](https://github.com/Levan7/city-evolution/blob/v0.38.1-preview/src/lincity-ng/GameView.cpp)
+- [Configuration and first-run directories](https://github.com/Levan7/city-evolution/blob/v0.38.1-preview/src/lincity-ng/Config.cpp)
 - [Soundtrack and audio settings](Soundtrack-and-Audio)
-- [Original project credits](https://github.com/Levan7/city-evolution/blob/v0.38.0-preview/data/gui/upstreamcredits.xml)
-- [Release history](https://github.com/Levan7/city-evolution/blob/v0.38.0-preview/CHANGELOG.md)
+- [Original project credits](https://github.com/Levan7/city-evolution/blob/v0.38.1-preview/data/gui/upstreamcredits.xml)
+- [Release history](https://github.com/Levan7/city-evolution/blob/v0.38.1-preview/CHANGELOG.md)
 
 
 When filing a bug on [GitHub Issues](https://github.com/Levan7/city-evolution/issues), state:

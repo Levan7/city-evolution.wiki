@@ -21,11 +21,11 @@ The new tracks are stereo 48 kHz Ogg Vorbis. Their measured integrated loudness 
 
 Open **Settings** from the main menu. Background Music toggles playback; its minus and plus buttons change the music volume independently of sound effects. The left and right arrows switch tracks.
 
-## Preview 38 audio balance
+## Preview 38 Hotfix 1 audio balance
 
-The in-game mix brings the music closer to its mastered level and gives effects more room beneath it. New installations start with music and sound effects at 80%. Existing volume settings are preserved, but the new gain mapping applies to them as well. At the previous 50% music setting, playback is about 3.8 dB louder. Even with SoundFX turned up to 100%, the peak gain of ordinary effects is lower than in earlier previews. Rain and storms fade in and out at a quieter level and continue to follow the SoundFX setting.
+Ordinary effects are restored to 90% of their pre-Preview 38 gain at the same SoundFX setting. Music gains are 10% higher than in Preview 38 (about 0.83 dB). New installations start with Music at 80% and SoundFX at 100%. Existing settings are preserved; if your SoundFX slider is still at 80%, raise it to 100% to hear the full restored effects. Rain and storms retain their relative emphasis and gentle fade.
 
-The two playlists use the same volume mapping. The original audio files are unchanged by this balance adjustment. Each control can still be reduced to zero for silence. If you prefer a particularly quiet city, try Music at 75–80% and SoundFX at 50–70%.
+Both soundtracks use the same music mapping. Recordings are unchanged. Smooth linked-channel peak protection compresses loud overlapping samples without a persistent volume reduction. Each control can still be reduced to zero for silence.
 
 ## Choosing a soundtrack
 

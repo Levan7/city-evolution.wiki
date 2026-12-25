@@ -1,12 +1,18 @@
 # City Evolution Wiki
 
-**Player guide · Preview 38 — City Voices & Midnight Skies**
+**Player guide · Preview 38 Hotfix 1 — Audio & Terrain Balance**
 
 Build a city from a quiet settlement into a connected regional economy. Manage food and water, power, jobs, industry, trade, public services, transportation, technology, neighborhoods and taxes—or give the Mayor responsibility for some of those decisions.
 
 [Download the game](https://github.com/Levan7/city-evolution/releases) | [Source code](https://github.com/Levan7/city-evolution) | [Issues](https://github.com/Levan7/city-evolution/issues)
 
-![City Evolution](https://raw.githubusercontent.com/Levan7/city-evolution/v0.38.0-preview/data/images/evolution/city-menu.png)
+![City Evolution](https://raw.githubusercontent.com/Levan7/city-evolution/v0.38.1-preview/data/images/evolution/city-menu.png)
+
+## Preview 38 Hotfix 1
+
+- More [audible city sounds](Soundtrack-and-Audio), with effects restored to 90% of their pre-38 gain and music 10% louder than Preview 38.
+- [Land-rich new maps](Nature-and-Weather), with scattered tiny water spots removed and coastlines that grow gradually with map size.
+- Existing cities retain their saved terrain.
 
 ## What's new in Preview 38
 
@@ -63,7 +69,7 @@ Build a city from a quiet settlement into a connected regional economy. Manage f
 
 ## Version and accuracy
 
-This edition targets [v0.38.0-preview](https://github.com/Levan7/city-evolution/releases/tag/v0.38.0-preview). Preview 38 mechanics and artwork are documented alongside earlier inherited reference details. Check in-game Help for exact settings and see [Versions and sources](Versions-and-Sources) for verification and limitations.
+This edition targets [v0.38.1-preview](https://github.com/Levan7/city-evolution/releases/tag/v0.38.1-preview). Preview 38 mechanics and artwork are documented alongside earlier inherited reference details. Check in-game Help for exact settings and see [Versions and sources](Versions-and-Sources) for verification and limitations.
 
 City Evolution is developed by Levan at Biscuit Maker Games. The original LinCity-NG source, assets, author acknowledgments and licenses are credited separately in the game and [project repository](https://github.com/Levan7/city-evolution).
 
