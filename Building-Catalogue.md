@@ -79,7 +79,7 @@ Build from the **Services** drawer.
 |---|---|---|---|---|---|---|
 | Elementary School | 2×2 | $10,000 → $260,000 | 0.1% | labor, goods | waste | Trains technicians. Adds 2 technology per teaching day; consumes 30 goods and produces 10 waste. |
 | University | 3×3 | $20,000 → $520,000 | 15% | labor, goods | waste | Trains engineers. Adds 4 technology per working day; consumes 150 goods and produces 50 waste. |
-| Fire Station | 2×2 | $20,000 → $220,000 | 0% | labor, goods | waste | Available at the beginning of the game. A funded station sends crews anywhere it can reach. Roads speed the response. |
+| Fire Station | 2×2 | $20,000 → $220,000 | 1% | labor, goods | waste | Available once technology reaches 1%. Fires burn out naturally before then. A funded station sends crews anywhere it can reach. Roads speed the response. |
 | Hospital (Health Centre) | 2×2 | $100,000 → $300,000 | 11% | labor, goods | waste | Shown as Health Centre. Health cover makes homes more desirable and cuts pollution deaths. |
 | Sports Palace | 2×2 | $2,000 → $8,000 | 1.2% | labor, goods | waste | Sport and entertainment for homes. Needs a market in range if it has no road. |
 | Police (Police station) | 2×2 | $8,000 | 0% | labor, goods | waste | Staffed stations reduce incident risk. |

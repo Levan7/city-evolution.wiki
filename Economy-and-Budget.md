@@ -186,7 +186,7 @@ Flu values are game tuning, not medical advice or a model of any real disease.
 - Fire stations, health centres and police stations send **crews** to incidents.
 - Crews travel along roads. Roads are fastest, congested roads slow them, open land and trees slow them more. Water needs a usable crossing.
 - **Funding sets crew count:** a funded, non-evacuating station can dispatch up to max(1, funding ÷ 50 rounded down), subject to incidents and routing; 100% supports two crews, 150% three, 200% four. A zero-funded station cannot dispatch. [34.3]
-- Fire stations can be built at 0% technology. Ordinary unanswered fires destroy buildings after 600 game days; remaining flames and smoke clear naturally within another 400 days. Civic landmarks have a faster 120-day destruction and 240-day natural burnout timeline, followed by 30 game days of rebuilding. Firefighters can prevent destruction or clear the fire sooner.
+- Fire stations can be built at 1% technology. Ordinary unanswered fires destroy buildings after 600 game days; remaining flames and smoke clear naturally within another 400 days. Civic landmarks have a faster 120-day destruction and 240-day natural burnout timeline, followed by 30 game days of rebuilding. Firefighters can prevent destruction or clear the fire sooner.
 
 ---
 
@@ -199,7 +199,7 @@ These buildings provide services. Their **funding** is set in the Budget > Servi
 
 - **Schools and universities.** Train skilled workers. See section [7](#7-skills-workers-and-factories).
 - **Health centres.** Recovery from illness; ambulances.
-- **Fire stations.** Available at 0% technology. Crews fight fires; funding sets crew count.
+- **Fire stations.** Available at 1% technology. Crews fight fires; funding sets crew count.
 - **Police stations.** Staffed police reduce incident risk. [notes]
 - **Church.** $6,000, 3 by 3 tiles, no technology needed. It takes 2 labour and 1 goods a day, gives +1 technology point a day while it works, and raises the mood of homes within about 8 tiles. A closed church gives no benefit. [notes]
 - **Parks and monuments.** Green space and approval. [notes]

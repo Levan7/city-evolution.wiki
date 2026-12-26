@@ -43,6 +43,10 @@ Use the advisor (City Hall > All advice). Its messages match these causes.
 
 ## 27. Frequently asked questions
 
+**Why does the city look simpler at maximum zoom-out?** Hotfix 3 uses a cached isometric overview when each tile is about eight pixels wide or smaller. It keeps the actual terrain, road, rail, building and water positions, snow tint and district outlines without drawing thousands of tiny animations. Zoom back in to restore full artwork. Simulation speed and services are unchanged.
+
+**Why can't I build a fire station at the start?** Fire stations unlock at 1% technology. Develop education and technology first. Fires eventually burn out even without crews, and ruined civic landmarks rebuild.
+
 **Why is my house empty?** Homes need food, water and power, and people need jobs. Check the advisor for the missing thing.
 
 **Why does my factory run so slowly?** It lacks technicians or engineers. Each factory needs a set number (section [7.2](Economy-and-Budget#72-what-needs-skilled-workers)). Unstaffed factories run at 25%.

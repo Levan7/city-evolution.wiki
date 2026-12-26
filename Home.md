@@ -1,20 +1,26 @@
 # City Evolution Wiki
 
-**Player guide · Preview 38 Hotfix 2 — Construction & Civic Fixes**
+**Player guide · Preview 38 Hotfix 3 — Stability & Performance**
 
 Build a city from a quiet settlement into a connected regional economy. Manage food and water, power, jobs, industry, trade, public services, transportation, technology, neighborhoods and taxes—or give the Mayor responsibility for some of those decisions.
 
 [Download the game](https://github.com/Levan7/city-evolution/releases) | [Source code](https://github.com/Levan7/city-evolution) | [Issues](https://github.com/Levan7/city-evolution/issues)
 
-![City Evolution](https://raw.githubusercontent.com/Levan7/city-evolution/v0.38.2-preview/data/images/evolution/city-menu.png)
+![City Evolution](https://raw.githubusercontent.com/Levan7/city-evolution/v0.38.3-preview/data/images/evolution/city-menu.png)
 
-## Preview 38 Hotfix 2
+## Preview 38 Hotfix 3
+
+- **Faster whole-city view:** at extreme zoom-out a cached map preserves every tile, roads, water, forests, snow and district outlines. Zoom in for detailed buildings, people and vehicles.
+- Fire stations now unlock at **1% technology**. Unanswered fires still expire naturally; firefighters can prevent destruction once built.
+- Reliability improvements: cleanup after demolition, safer UI error handling, smoke and sanitizer regression checks.
+
+## Preview 38 Hotfix 2 (earlier changes)
 
 - Construction has an audible confirmation for every manually placed building, route and City Park; effects are 7% quieter than Hotfix 1 with music unchanged.
 - Middle mouse panning works while selecting City Parks and districts.
 - Debt warnings appear in City Times rather than repeatedly interrupting construction.
 - Gothic homes and City Hall have more compact artwork, with their original footprints.
-- [Fire stations](Economy-and-Budget#75-emergency-crews-and-incidents) unlock at 0% technology. Fires burn out naturally; ruined civic landmarks rebuild even without firefighters.
+- [Fires](Economy-and-Budget#75-emergency-crews-and-incidents) burn out naturally; ruined civic landmarks rebuild even without firefighters. Hotfix 3 supersedes the previous 0% construction unlock.
 
 ## Preview 38 Hotfix 1
 
@@ -77,7 +83,7 @@ Build a city from a quiet settlement into a connected regional economy. Manage f
 
 ## Version and accuracy
 
-This edition targets [v0.38.2-preview](https://github.com/Levan7/city-evolution/releases/tag/v0.38.2-preview). Preview 38 mechanics and artwork are documented alongside earlier inherited reference details. Check in-game Help for exact settings and see [Versions and sources](Versions-and-Sources) for verification and limitations.
+This edition targets [v0.38.3-preview](https://github.com/Levan7/city-evolution/releases/tag/v0.38.3-preview). Preview 38 mechanics and artwork are documented alongside earlier inherited reference details. Check in-game Help for exact settings and see [Versions and sources](Versions-and-Sources) for verification and limitations.
 
 City Evolution is developed by Levan at Biscuit Maker Games. The original LinCity-NG source, assets, author acknowledgments and licenses are credited separately in the game and [project repository](https://github.com/Levan7/city-evolution).
 
